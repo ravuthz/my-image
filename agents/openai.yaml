@@ -1,0 +1,4 @@
+interface:
+  display_name: "My Image"
+  short_description: "Generate and edit images with Khmer typography"
+  default_prompt: "Use $my-image to create a 3×3 grid of nine versions of the same image with accurate Khmer lettering."
